@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use indentify in your work, please cite both the paper and this repository."
+title: "indentify"
+type: software
+authors:
+  - family-names: "Oddes"
+    given-names: "Zohar"
+    affiliation: "Faculty of Mechanical Engineering, Technion Institute of Technology, Haifa, Israel"
+  - family-names: "Solav"
+    given-names: "Dana"
+    affiliation: "Faculty of Mechanical Engineering, Technion Institute of Technology, Haifa, Israel"
+repository-code: "https://github.com/SolavLab/indentify"
+license: AGPL-3.0
+keywords:
+  - indentation
+  - soft tissue
+  - hyperelasticity
+  - parameter identifiability
+  - inverse finite element analysis
+  - FEBio
+  - GIBBON
+  - MATLAB
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Oddes"
+      given-names: "Zohar"
+    - family-names: "Solav"
+      given-names: "Dana"
+  title: "Identifiability of soft tissue constitutive parameters from in-vivo macro-indentation"
+  journal: "Journal of the Mechanical Behavior of Biomedical Materials"
+  volume: 140
+  start: 105708
+  year: 2023
+  month: 4
+  doi: "10.1016/j.jmbbm.2023.105708"
