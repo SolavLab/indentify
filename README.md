@@ -10,7 +10,7 @@
 - [Installation](#Installation)
 - module I: [ *Axisymmetric Indentation*](#Axisymmetric)
 - module II: [*Objective Function Analysis*](#ObjectiveFunction)
-- module III: [*Parameter Identification*](#Identification)
+<!-- - module III: [*Parameter Identification*](#Identification) -->
 
 # Project Summary <a name="Summary"></a>
 *indentify* is an open-source MATLAB project designed for exploring the identifiability of soft-tissue material parameters (hyperelastic laws) from noninvasive indentation test and inverse finite-element analysis. *indentify* utilizes the open-sourced software [GIBBON MATLAB toolbox](https://gibboncode.org) and [FEBio](https://febio.org/) nonlinear FE solver to create an automated and customizable environment for characterizing and solving the inverse problem with synthetic test data.
@@ -90,7 +90,7 @@ The main script of this module, [`SensitivityAnalysis_main.m`][SensitivityAnalys
 Additionally, [`MakePlots.m`][MakePlots.m] uses finite-differences to derive a second order approximation to the objective function at the global minimum, and displays heatmaps of certain of its properties which are helpful for evaluating the sensitivity. For a detailed explanation on the outputted visuals and practical examples, see [Oddes & Solav (2023)](https://doi.org/10.1016/j.jmbbm.2023.105708) ([open-access preprint](https://engrxiv.org/preprint/view/2697)).
 
 
-## Parameter Identification <a name="Identification"></a>
+<!-- ## Parameter Identification <a name="Identification"></a> -->
 
 
 <!-- Links to m-files  -->
